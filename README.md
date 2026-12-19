@@ -1,6 +1,6 @@
 # CampusLab - TP2
 
-**Autor:** <seu nome completo> | **Disciplina:** <código da disciplina> | **Trilha:** Java 21
+**Autor:** Álify Raphael Ferreira Silva | **Disciplina:** Projeto de Bloco: Desenvolvimento Back-End [26E4_5] | **Trilha:** Java 21
 
 Sistema de empréstimo de equipamentos de laboratório. No TP2, o modelo de classes
 derivado dos casos de uso do TP1 foi implementado como um programa standalone
@@ -49,6 +49,5 @@ a partir deles e estão no PDF de entrega junto com o relatório de rastreabilid
 
 ## Uso de IA
 
-Trabalho desenvolvido com apoio da inteligência artificial da Anthropic, por meio do
-agente Claude (modelo Claude Sonnet 5.5). O conteúdo foi revisado pelo autor, que
-responde por ele.
+Trabalho desenvolvido pelo autor, com apoio da inteligência artificial da Anthropic, por meio do
+agente Claude (modelo Claude Sonnet 5.5),  utilizada exclusivamente durante a elaboração do programa standalone inicial, como ferramenta de auxílio à programação para revisão de sintaxe, esclarecimento de dúvidas e explicação do código produzido. A implementação e o desenvolvimento do projeto foram realizados pelo autor.
