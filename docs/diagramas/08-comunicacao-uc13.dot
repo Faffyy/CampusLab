@@ -1,0 +1,23 @@
+// UC13 Registrar devolução - diagrama de comunicação
+digraph G {
+  graph [fontname="DejaVu Sans", fontsize=15, label="UC13 Registrar devolução - diagrama de comunicação\n\n", labelloc=t, pad=0.4, nodesep=0.9, ranksep=1.1, splines=true, rankdir=TB];
+  node [fontname="DejaVu Sans", fontsize=12, shape=box, style=filled, fillcolor="#EEEEEE", color="#888888", margin="0.2,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=11, color="#555555"];
+  ator [label="«ator»\nResponsável", shape=box, style="rounded,dashed", fillcolor=white];
+  menu [label=<<u>:MenuConsole</u>>];
+  camp [label=<<u>:CampusLab</u>>];
+  rel [label=<<u>:RelogioSistema</u>>];
+  sol [label=<<u>solicitacao:Solicitacao</u>>];
+  eq [label=<<u>equipamento:Equipamento</u>>];
+  edge [arrowhead=vee, arrowsize=0.8];
+  ator -> menu [label="1: opção 4 e número\l6: confirma\l"];
+  menu -> ator [label="5: dados e destaque do atraso [A2]\l8: devolução registrada ou motivo\l", style=dashed];
+  menu -> camp [label="2: consultarSolicitacao(executor, id)\l3: hoje()\l7: registrarDevolucao(executor, id)\l"];
+  camp -> camp [label="2.1, 7.1: exigirResponsavelAtivo(executor)\l2.2, 7.2: buscarSolicitacao(id)\l"];
+  camp -> rel [label="3.1: hoje()\l7.3: hoje()\l"];
+  menu -> sol [label="4: estaEmAtraso(hoje)\l7.5: foiDevolvidaComAtraso()\l"];
+  camp -> sol [label="7.4: registrarDevolucao(hoje)\l   [A1: OperacaoInvalidaException]\l"];
+  sol -> eq [label="7.4.1: devolver()\l"];
+  edge [arrowhead=none];
+  nota [shape=note, fillcolor="#FFFDE7", label="Mesma interação do diagrama de sequência do UC13.\nO atraso é calculado (RN13) e só é exibido;\na devolução em atraso é aceita sem multa.", fontsize=11];
+}

@@ -1,0 +1,21 @@
+// UC11 Analisar solicitação - diagrama de comunicação
+digraph G {
+  graph [fontname="DejaVu Sans", fontsize=15, label="UC11 Analisar solicitação - diagrama de comunicação\n\n", labelloc=t, pad=0.4, nodesep=0.9, ranksep=1.1, splines=true, rankdir=TB];
+  node [fontname="DejaVu Sans", fontsize=12, shape=box, style=filled, fillcolor="#EEEEEE", color="#888888", margin="0.2,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=11, color="#555555"];
+  ator [label="«ator»\nResponsável", shape=box, style="rounded,dashed", fillcolor=white];
+  menu [label=<<u>:MenuConsole</u>>];
+  camp [label=<<u>:CampusLab</u>>];
+  sol [label=<<u>solicitacao:Solicitacao</u>>];
+  eq [label=<<u>equipamento:Equipamento</u>>];
+  edge [arrowhead=vee, arrowsize=0.8];
+  ator -> menu [label="1: opção 2\l3: número e decisão\l"];
+  menu -> ator [label="5: nova situação ou motivo da recusa\l", style=dashed];
+  menu -> camp [label="2: listarSolicitacoesEmAberto(executor)\l4a: autorizarSolicitacao(executor, id)\l4b: rejeitarSolicitacao(executor, id)  [A1]\l4c: listarSolicitacoesEmAberto(executor)  [A2]\l"];
+  camp -> camp [label="2.1, 4a.1, 4b.1: exigirResponsavelAtivo(executor)\l4a.2, 4b.2: buscarSolicitacao(id)\l"];
+  camp -> sol [label="4a.3: autorizar()\l4b.3: rejeitar()\l   [A2: OperacaoInvalidaException]\l"];
+  sol -> sol [label="4a.3.1, 4b.3.1: exigirSituacao(AGUARDANDO_ANALISE)\l"];
+  sol -> eq [label="4b.3.2: liberar()\l"];
+  edge [arrowhead=none];
+  nota [shape=note, fillcolor="#FFFDE7", label="Prefixos 4a, 4b e 4c: autorizar (fluxo principal),\nrejeitar (A1) e lista atualizada após recusa (A2).", fontsize=11];
+}

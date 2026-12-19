@@ -1,0 +1,45 @@
+---
+title: UC11 Analisar solicitação - diagrama de sequência
+---
+sequenceDiagram
+    autonumber
+    actor A as Responsável (ator)
+    participant M as :MenuConsole
+    participant C as :CampusLab
+    participant S as solicitacao:Solicitacao
+    participant E as equipamento:Equipamento
+
+    A->>M: opção 2 (Analisar solicitações)
+    M->>C: listarSolicitacoesEmAberto(executor)
+    C->>C: exigirResponsavelAtivo(executor)
+    C-->>M: lista em aberto (mais antiga primeiro)
+    M-->>A: lista com solicitante, equipamento, data e situação
+    A->>M: número da solicitação e decisão
+    alt Fluxo principal: autorizar
+        M->>C: autorizarSolicitacao(executor, id)
+        C->>C: exigirResponsavelAtivo(executor)
+        C->>C: buscarSolicitacao(id)
+        C->>S: autorizar()
+        S->>S: exigirSituacao(AGUARDANDO_ANALISE)
+        S->>S: situacao = AUTORIZADA
+    else A1 rejeitar (RN11, RN17)
+        M->>C: rejeitarSolicitacao(executor, id)
+        C->>C: exigirResponsavelAtivo(executor)
+        C->>C: buscarSolicitacao(id)
+        C->>S: rejeitar()
+        S->>S: exigirSituacao(AGUARDANDO_ANALISE)
+        S->>E: liberar()
+        E->>E: situacao = DISPONIVEL
+        S->>S: situacao = REJEITADA
+    end
+    alt A2 solicitação não está mais aguardando análise
+        S--)C: OperacaoInvalidaException
+        C--)M: OperacaoInvalidaException
+        M-->>A: motivo da recusa
+        M->>C: listarSolicitacoesEmAberto(executor)
+        C-->>M: lista atualizada
+        M-->>A: lista atualizada
+    end
+    S-->>C: ok
+    C-->>M: solicitacao
+    M-->>A: nova situação da solicitação e do equipamento

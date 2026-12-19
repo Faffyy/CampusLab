@@ -1,0 +1,386 @@
+=== CampusLab - controle de empréstimos de equipamentos ===
+
+Hoje (relógio do sistema): 16/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Diego Rocha (Solicitante).
+Aviso: seu cadastro está inativo. Você pode consultar, mas não solicitar (RN05).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [LIVRE]   NB-001 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Solicitação recusada: o seu cadastro está inativo (RN05).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 16/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Carla Mendes (Solicitante).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [LIVRE]   NB-001 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Solicitação recusada: você já tem 2 solicitações em andamento, o limite permitido (RN06).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 16/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Bruno Lima (Solicitante).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [LIVRE]   NB-001 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Solicitação recusada: o equipamento PJ-001 está emprestado (RN08).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [LIVRE]   NB-001 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Equipamento xyz-999 não encontrado.
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [LIVRE]   NB-001 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Solicitação 3 registrada para NB-001. Situação: aguardando análise.
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Suas solicitações em andamento (1):
+  #3 | NB-001 | Bruno Lima | aguardando análise | pedido 16/12/2026 23:36
+Equipamentos sob sua responsabilidade: 0
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 16/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Ana Souza (Responsável).
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Solicitações em aberto (mais antiga primeiro) (2):
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+  #3 | NB-001 | Bruno Lima | aguardando análise | pedido 16/12/2026 23:36
+Número da solicitação a analisar (0 para voltar): Autorizar ou rejeitar? (a/r): Solicitação 3 agora está autorizada. Equipamento NB-001: reservado.
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Solicitações em aberto (mais antiga primeiro) (2):
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+  #3 | NB-001 | Bruno Lima | autorizada | pedido 16/12/2026 23:36
+Número da solicitação a analisar (0 para voltar): Autorizar ou rejeitar? (a/r): Operação recusada: não é possível rejeitar a solicitação 3, que está na situação "autorizada".
+Lista atualizada (2):
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+  #3 | NB-001 | Bruno Lima | autorizada | pedido 16/12/2026 23:36
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Número da solicitação autorizada: Retirada confirmada. Devolução até 23/12/2026.
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Número da solicitação (empréstimo ativo): Dados do registro (1):
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+Confirmar a devolução? (s/n): Devolução recusada: a solicitação 2 está na situação "aguardando análise", e só um empréstimo ativo pode ser devolvido (RN14).
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Quantos dias avançar? Relógio avançado. Hoje é 24/12/2026.
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 24/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Carla Mendes (Solicitante).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Equipamentos (6):
+  [OCUPADO] NB-001 - Notebook Dell Latitude 5440 [Notebook] - emprestado
+  [LIVRE]   NB-002 - Notebook Dell Latitude 5440 [Notebook] - disponível
+  [OCUPADO] NB-003 - Notebook Lenovo ThinkPad E14 [Notebook] - em manutenção
+  [OCUPADO] PJ-001 - Projetor Epson PowerLite [Projetor] - emprestado
+  [OCUPADO] CM-001 - Câmera Canon EOS Rebel T7 [Câmera] - reservado
+  [LIVRE]   MC-001 - Microfone Rode NT-USB [Microfone] - disponível
+Patrimônio do equipamento desejado: Solicitação recusada: há devolução em atraso dos equipamentos PJ-001 (RN07).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Seu histórico (2):
+  #1 | PJ-001 | Carla Mendes | empréstimo ativo | pedido 16/12/2026 23:36 | retirada 16/12/2026 | prazo 23/12/2026 | EM ATRASO há 1 dia(s)
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 24/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Ana Souza (Responsável).
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Número da solicitação (empréstimo ativo): Dados do registro (1):
+  #1 | PJ-001 | Carla Mendes | empréstimo ativo | pedido 16/12/2026 23:36 | retirada 16/12/2026 | prazo 23/12/2026 | EM ATRASO há 1 dia(s)
+Atenção: este empréstimo está em atraso. A devolução é aceita normalmente, sem multa.
+Confirmar a devolução? (s/n): Devolução registrada em 24/12/2026. Empréstimo finalizado e equipamento PJ-001 disponível.
+Atenção: devolução feita depois do prazo (23/12/2026).
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Solicitações em aberto (mais antiga primeiro) (1):
+  #2 | CM-001 | Carla Mendes | aguardando análise | pedido 16/12/2026 23:36
+Número da solicitação a analisar (0 para voltar): Autorizar ou rejeitar? (a/r): Solicitação 2 agora está rejeitada. Equipamento CM-001: disponível.
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Valor inválido: digite um número inteiro.
+Escolha: Patrimônio: Encaminhado: PJ-001 - Projetor Epson PowerLite [Projetor] - em manutenção
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Todas as movimentações (3):
+  #1 | PJ-001 | Carla Mendes | finalizada | pedido 16/12/2026 23:36 | retirada 16/12/2026 | prazo 23/12/2026 | devolução 24/12/2026 (com atraso)
+  #2 | CM-001 | Carla Mendes | rejeitada | pedido 16/12/2026 23:36
+  #3 | NB-001 | Bruno Lima | empréstimo ativo | pedido 16/12/2026 23:36 | retirada 16/12/2026 | prazo 23/12/2026 | EM ATRASO há 1 dia(s)
+
+--- Menu do Responsável ---
+ 1 - Consultar equipamentos (UC01)
+ 2 - Analisar solicitações (UC11)
+ 3 - Confirmar retirada (UC12)
+ 4 - Registrar devolução (UC13)
+ 5 - Consultar movimentações (UC14)
+ 6 - Cadastrar usuário (UC06)
+ 7 - Ativar ou inativar usuário (UC07)
+ 8 - Cadastrar equipamento (UC08)
+ 9 - Encaminhar para manutenção (UC09)
+10 - Concluir manutenção (UC10)
+11 - Avançar o relógio (demonstração)
+ 0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 24/12/2026
+Informe sua matrícula (ou 0 para encerrar): Olá, Bruno Lima (Solicitante).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Suas solicitações em andamento (1):
+  #3 | NB-001 | Bruno Lima | empréstimo ativo | pedido 16/12/2026 23:36 | retirada 16/12/2026 | prazo 23/12/2026 | EM ATRASO há 1 dia(s)
+Número da solicitação a cancelar: Cancelamento recusado: a solicitação 3 está na situação "empréstimo ativo". Só é possível cancelar antes da retirada (RN10).
+
+--- Menu do Solicitante ---
+1 - Consultar equipamentos (UC01)
+2 - Solicitar empréstimo (UC02)
+3 - Cancelar solicitação (UC03)
+4 - Minhas solicitações e equipamentos (UC04)
+5 - Meu histórico (UC05)
+0 - Sair
+Escolha: Até logo.
+
+Hoje (relógio do sistema): 24/12/2026
+Informe sua matrícula (ou 0 para encerrar): Programa encerrado.

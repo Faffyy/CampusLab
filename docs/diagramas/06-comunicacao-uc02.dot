@@ -1,0 +1,27 @@
+// UC02 Solicitar empréstimo - diagrama de comunicação
+digraph G {
+  graph [fontname="DejaVu Sans", fontsize=15, label="UC02 Solicitar empréstimo - diagrama de comunicação\n\n", labelloc=t, pad=0.4, nodesep=0.9, ranksep=1.1, splines=true, rankdir=TB];
+  node [fontname="DejaVu Sans", fontsize=12, shape=box, style=filled, fillcolor="#EEEEEE", color="#888888", margin="0.2,0.12"];
+  edge [fontname="DejaVu Sans", fontsize=11, color="#555555"];
+  ator [label="«ator»\nSolicitante", shape=box, style="rounded,dashed", fillcolor=white];
+  menu [label=<<u>:MenuConsole</u>>];
+  camp [label=<<u>:CampusLab</u>>];
+  rel [label=<<u>:RelogioSistema</u>>];
+  usu [label=<<u>usuario:Solicitante</u>>];
+  cls [label=<<u>Solicitacao (classe)</u>>];
+  eq [label=<<u>equipamento:Equipamento</u>>];
+  nova [label=<<u>nova:Solicitacao</u>>];
+  edge [arrowhead=vee, arrowsize=0.8];
+  ator -> menu [label="1: opção 2\l3: patrimônio\l"];
+  menu -> ator [label="5: confirmação ou motivo da recusa\l", style=dashed];
+  menu -> camp [label="2: consultarEquipamentos()\l4: solicitarEmprestimo(usuario, patrimonio)\l"];
+  camp -> camp [label="4.3: exigirSolicitante(usuario)\l4.4: buscarEquipamento(patrimonio)\l4.7: solicitacoes.add(nova)\l"];
+  camp -> rel [label="4.1: hoje()\l4.5: agora()\l"];
+  camp -> usu [label="4.2: verificarPodeSolicitar(hoje)\l   [A1, A2, A3: lança exceção]\l"];
+  camp -> cls [label="4.6: registrar(id, solicitante, equipamento, agora)\l"];
+  cls -> eq [label="4.6.1: reservar()\l   [A4: EquipamentoIndisponivelException]\l"];
+  cls -> nova [label="4.6.2: «create»\l"];
+  cls -> usu [label="4.6.3: adicionarSolicitacao(nova)\l"];
+  edge [arrowhead=none];
+  nota [shape=note, fillcolor="#FFFDE7", label="Mesma interação do diagrama de sequência do UC02.\nUma exceção em 4.2 ou 4.6.1 interrompe o fluxo:\nnada é gravado e o MenuConsole mostra o motivo.", fontsize=11];
+}

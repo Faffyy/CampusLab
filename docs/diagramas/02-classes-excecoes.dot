@@ -1,0 +1,23 @@
+// CampusLab TP2 - Diagrama de classes (hierarquia de exceções)
+digraph Excecoes {
+  graph [rankdir=BT, fontname="DejaVu Sans", fontsize=14, nodesep=0.35, ranksep=0.6, pad=0.3,
+         label="CampusLab TP2 - Diagrama de classes (exceções)", labelloc=t];
+  node  [shape=record, fontname="DejaVu Sans", fontsize=11, style=filled, fillcolor="#EEEEEE", color="#888888"];
+  edge  [arrowhead=empty, color="#555555"];
+
+  Exception [label="{«Java»\nException}"];
+  CampusLab [label="{CampusLabException|+CampusLabException(mensagem)}"];
+  Recusada [label="{SolicitacaoRecusadaException|+SolicitacaoRecusadaException(mensagem)}"];
+  Inativo  [label="{CadastroInativoException\n(UC02 A1, RN05)|+CadastroInativoException()}"];
+  Atraso   [label="{EmprestimoEmAtrasoException\n(UC02 A2, RN07)|+EmprestimoEmAtrasoException(patrimonios)}"];
+  Limite   [label="{LimiteSolicitacoesException\n(UC02 A3, RN06)|+LimiteSolicitacoesException(limite)}"];
+  Indisp   [label="{EquipamentoIndisponivelException\n(UC02 A4, RN08)|+EquipamentoIndisponivelException(patrimonio, situacao)}"];
+  Invalida [label="{OperacaoInvalidaException\n(UC11 A2, UC13 A1, RN16)|+OperacaoInvalidaException(mensagem)}"];
+  Dup      [label="{DuplicidadeException\n(RN01, RN02)|+DuplicidadeException(mensagem)}"];
+  NaoEnc   [label="{NaoEncontradoException|+NaoEncontradoException(mensagem)}"];
+  Acesso   [label="{AcessoNegadoException\n(RNF07, RN03)|+AcessoNegadoException(mensagem)}"];
+
+  CampusLab -> Exception;
+  Recusada -> CampusLab; Invalida -> CampusLab; Dup -> CampusLab; NaoEnc -> CampusLab; Acesso -> CampusLab;
+  Inativo -> Recusada; Atraso -> Recusada; Limite -> Recusada; Indisp -> Recusada;
+}

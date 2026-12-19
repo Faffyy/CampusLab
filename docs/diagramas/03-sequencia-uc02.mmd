@@ -1,0 +1,50 @@
+---
+title: UC02 Solicitar empréstimo - diagrama de sequência
+---
+sequenceDiagram
+    autonumber
+    actor A as Solicitante (ator)
+    participant M as :MenuConsole
+    participant C as :CampusLab
+    participant R as :RelogioSistema
+    participant U as usuario:Solicitante
+    participant S as Solicitacao (classe)
+    participant E as equipamento:Equipamento
+
+    A->>M: opção 2 (Solicitar empréstimo)
+    M->>C: consultarEquipamentos()
+    C-->>M: lista de equipamentos
+    M-->>A: lista com a situação de cada equipamento (UC01)
+    A->>M: patrimônio escolhido
+    M->>C: solicitarEmprestimo(usuario, patrimonio)
+    C->>R: hoje()
+    R-->>C: hoje
+    C->>U: verificarPodeSolicitar(hoje)
+    alt A1 cadastro inativo (RN05)
+        U--)C: CadastroInativoException
+    else A2 empréstimo em atraso (RN07)
+        U->>U: getEmprestimosEmAtraso(hoje)
+        U--)C: EmprestimoEmAtrasoException
+    else A3 limite de 2 atingido (RN06)
+        U->>U: getSolicitacoesEmAndamento()
+        U--)C: LimiteSolicitacoesException
+    end
+    C->>C: exigirSolicitante(usuario)
+    C->>C: buscarEquipamento(patrimonio)
+    C->>R: agora()
+    R-->>C: data e hora
+    C->>S: registrar(id, solicitante, equipamento, agora)
+    S->>E: reservar()
+    alt A4 equipamento indisponível (RN08)
+        E--)S: EquipamentoIndisponivelException
+        S--)C: EquipamentoIndisponivelException
+    end
+    E->>E: situacao = RESERVADO
+    create participant N as nova:Solicitacao
+    S->>N: «create» situacao = AGUARDANDO_ANALISE
+    S->>U: adicionarSolicitacao(nova)
+    S-->>C: nova
+    C->>C: solicitacoes.add(nova)
+    C-->>M: nova
+    M-->>A: "Solicitação N registrada, aguardando análise"
+    Note over M,C: Em A1 a A4 a exceção chega ao MenuConsole,<br/>que mostra o motivo (RNF04). Nada é gravado.

@@ -1,0 +1,44 @@
+---
+title: UC13 Registrar devolução - diagrama de sequência
+---
+sequenceDiagram
+    autonumber
+    actor A as Responsável (ator)
+    participant M as :MenuConsole
+    participant C as :CampusLab
+    participant R as :RelogioSistema
+    participant S as solicitacao:Solicitacao
+    participant E as equipamento:Equipamento
+
+    A->>M: opção 4 e número do empréstimo
+    M->>C: consultarSolicitacao(executor, id)
+    C->>C: exigirResponsavelAtivo(executor)
+    C->>C: buscarSolicitacao(id)
+    C-->>M: solicitacao
+    M->>C: hoje()
+    C->>R: hoje()
+    R-->>C: hoje
+    C-->>M: hoje
+    M->>S: estaEmAtraso(hoje)
+    S-->>M: true ou false
+    M-->>A: dados do empréstimo (e destaque do atraso, fluxo A2)
+    A->>M: confirma a devolução
+    M->>C: registrarDevolucao(executor, id)
+    C->>C: exigirResponsavelAtivo(executor)
+    C->>C: buscarSolicitacao(id)
+    C->>R: hoje()
+    R-->>C: hoje
+    C->>S: registrarDevolucao(hoje)
+    alt A1 não é empréstimo ativo (RN14)
+        S--)C: OperacaoInvalidaException
+        C--)M: OperacaoInvalidaException
+        M-->>A: motivo da recusa (nada é gravado)
+    end
+    S->>E: devolver()
+    E->>E: situacao = DISPONIVEL
+    S->>S: dataDevolucao = hoje, situacao = FINALIZADA
+    S-->>C: ok
+    C-->>M: solicitacao
+    M->>S: foiDevolvidaComAtraso()
+    S-->>M: true ou false
+    M-->>A: "Devolução registrada" (e aviso de atraso, fluxo A2)

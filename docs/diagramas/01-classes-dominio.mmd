@@ -1,0 +1,189 @@
+---
+title: CampusLab TP2 - Diagrama de classes (domínio e serviço)
+---
+classDiagram
+    direction TB
+
+    class Usuario {
+        <<abstract>>
+        -String matricula
+        -String nomeCompleto
+        -String email
+        -boolean ativo
+        +Usuario(matricula, nomeCompleto, email)
+        +getMatricula() String
+        +getNomeCompleto() String
+        +getEmail() String
+        +isAtivo() boolean
+        +ativar() void
+        +inativar() void
+        -exigirTexto(valor, campo)$ String
+        +getFuncao()* Funcao
+        +podeAdministrar()* boolean
+        +verificarPodeSolicitar(hoje)* void
+    }
+
+    class Solicitante {
+        +int LIMITE_SOLICITACOES = 2$
+        -List~Solicitacao~ solicitacoes
+        +Solicitante(matricula, nomeCompleto, email)
+        +getFuncao() Funcao
+        +podeAdministrar() boolean
+        +verificarPodeSolicitar(hoje) void
+        ~adicionarSolicitacao(s) void
+        +getSolicitacoes() List~Solicitacao~
+        +getSolicitacoesEmAndamento() List~Solicitacao~
+        +getEmprestimosEmAtraso(hoje) List~Solicitacao~
+        +getEquipamentosSobResponsabilidade() List~Equipamento~
+    }
+
+    class Responsavel {
+        +Responsavel(matricula, nomeCompleto, email)
+        +getFuncao() Funcao
+        +podeAdministrar() boolean
+        +verificarPodeSolicitar(hoje) void
+    }
+
+    class Equipamento {
+        -String patrimonio
+        -String nome
+        -String descricao
+        -String categoria
+        -SituacaoEquipamento situacao
+        +Equipamento(patrimonio, nome, descricao, categoria)
+        +getPatrimonio() String
+        +getSituacao() SituacaoEquipamento
+        +estaDisponivel() boolean
+        +reservar() void
+        +liberar() void
+        +emprestar() void
+        +devolver() void
+        +enviarParaManutencao() void
+        +concluirManutencao() void
+        -mudarSituacao(esperada, nova) void
+    }
+
+    class Solicitacao {
+        +int PRAZO_DIAS = 7$
+        -int id
+        -Solicitante solicitante
+        -Equipamento equipamento
+        -LocalDateTime dataHoraSolicitacao
+        -SituacaoSolicitacao situacao
+        -LocalDate dataRetirada
+        -LocalDate prazoDevolucao
+        -LocalDate dataDevolucao
+        +registrar(id, solicitante, equipamento, agora)$ Solicitacao
+        +autorizar() void
+        +rejeitar() void
+        +cancelar() void
+        +confirmarRetirada(hoje) void
+        +registrarDevolucao(hoje) void
+        +estaEmAndamento() boolean
+        +estaEmAtraso(hoje) boolean
+        +diasDeAtraso(hoje) long
+        +foiDevolvidaComAtraso() boolean
+        -Solicitacao(id, solicitante, equipamento, dataHora)
+        -exigirSituacao(esperada, acao) void
+    }
+
+    class CampusLab {
+        -Map~String,Usuario~ usuarios
+        -Map~String,Equipamento~ equipamentos
+        -List~Solicitacao~ solicitacoes
+        -RelogioSistema relogio
+        -int proximoIdSolicitacao
+        +identificar(matricula) Usuario
+        +consultarEquipamentos() List~Equipamento~
+        +solicitarEmprestimo(usuario, patrimonio) Solicitacao
+        +cancelarSolicitacao(usuario, id) Solicitacao
+        +consultarMinhasSolicitacoes(usuario) List~Solicitacao~
+        +consultarMeusEquipamentos(usuario) List~Equipamento~
+        +consultarHistorico(usuario) List~Solicitacao~
+        +cadastrarResponsavelInicial(matricula, nome, email) Responsavel
+        +cadastrarUsuario(executor, matricula, nome, email, funcao) Usuario
+        +alterarSituacaoUsuario(executor, matricula, ativo) Usuario
+        +cadastrarEquipamento(exec, patr, nome, desc, cat) Equipamento
+        +encaminharParaManutencao(executor, patrimonio) Equipamento
+        +concluirManutencao(executor, patrimonio) Equipamento
+        +listarSolicitacoesEmAberto(executor) List~Solicitacao~
+        +autorizarSolicitacao(executor, id) Solicitacao
+        +rejeitarSolicitacao(executor, id) Solicitacao
+        +confirmarRetirada(executor, id) Solicitacao
+        +consultarSolicitacao(executor, id) Solicitacao
+        +registrarDevolucao(executor, id) Solicitacao
+        +consultarMovimentacoes(executor) List~Solicitacao~
+        +avancarRelogio(executor, dias) LocalDate
+        +hoje() LocalDate
+        -exigirResponsavelAtivo(usuario) void
+        -exigirSolicitante(usuario) Solicitante
+        -buscarEquipamento(patrimonio) Equipamento
+        -buscarSolicitacao(id) Solicitacao
+        -adicionarUsuario(usuario) void
+        -normalizar(chave)$ String
+    }
+
+    class RelogioSistema {
+        -int diasAdiantados
+        +agora() LocalDateTime
+        +hoje() LocalDate
+        +avancarDias(dias) void
+    }
+
+    class Funcao {
+        <<enumeration>>
+        SOLICITANTE
+        RESPONSAVEL
+    }
+
+    class SituacaoEquipamento {
+        <<enumeration>>
+        DISPONIVEL
+        RESERVADO
+        EMPRESTADO
+        EM_MANUTENCAO
+    }
+
+    class SituacaoSolicitacao {
+        <<enumeration>>
+        AGUARDANDO_ANALISE
+        AUTORIZADA
+        REJEITADA
+        CANCELADA
+        EMPRESTIMO_ATIVO
+        FINALIZADA
+        +estaEmAndamento() boolean
+    }
+
+    class MenuConsole {
+        -CampusLab campusLab
+        -Scanner entrada
+        +MenuConsole(campusLab, entrada)
+        +executar() void
+    }
+
+    class DadosDemonstracao {
+        +carregar(campusLab)$ void
+    }
+
+    class Main {
+        +main(args)$ void
+    }
+
+    Usuario <|-- Solicitante
+    Usuario <|-- Responsavel
+    CampusLab "1" *-- "0..*" Usuario : usuarios
+    CampusLab "1" *-- "0..*" Equipamento : equipamentos
+    CampusLab "1" *-- "0..*" Solicitacao : solicitacoes
+    CampusLab "1" *-- "1" RelogioSistema : relogio
+    Solicitante "1" o-- "0..*" Solicitacao : historico
+    Solicitacao "0..*" --> "1" Solicitante : solicitante
+    Solicitacao "0..*" --> "1" Equipamento : equipamento
+    Solicitacao ..> SituacaoSolicitacao
+    Equipamento ..> SituacaoEquipamento
+    Usuario ..> Funcao
+    MenuConsole --> CampusLab
+    Main ..> MenuConsole
+    Main ..> DadosDemonstracao
+    Main ..> CampusLab
+    DadosDemonstracao ..> CampusLab
